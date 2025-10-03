@@ -1,0 +1,155 @@
+
+* {
+box-sizing:border-box;
+}
+
+
+body{
+    margin:0;
+    padding:0;
+}
+
+.container{
+width: 92%;
+margin:0 auto;
+padding: 0 0;
+}
+
+
+h1{
+    color:orange;
+    text-align:center;
+    text-transform:uppercase;
+    margin-top: 0;
+}
+
+#intro{
+    text-align:center;
+}
+
+#personal-experience p{
+text-align: center;
+margin:0 auto;
+}
+
+
+
+h2{
+    color:#005f73;
+    margin-top:0;
+    text-transform: capitalize;
+}
+
+a{
+    color:#005f73;
+    text-decoration:none; 
+    
+}
+
+
+.bottone{
+    background-color:#f97316;
+    border-radius:8px;
+    height: 30px;
+    border:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    font-weight: bold;
+}
+
+.bottone:hover{
+    background-color: grey;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+    background-color: #005f73;
+    padding: 8px 14px;
+    overflow: hidden;
+}
+
+.navbar a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+    background-color: #005f73;
+    padding: 6px 10px;
+    border-radius: 6px;
+    
+}
+
+
+
+
+.photos{
+    display: flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap: wrap;
+    width: 92%;
+    margin: 16px auto;
+}
+    
+
+.photos img {
+    width:25%;
+    height: auto;
+    display: flex;
+    border: 2px solid black;
+    border-radius: 0;
+}
+
+
+.hornocal{
+display: flex;
+justify-content: center;
+margin: 16px 0 24px;
+}
+
+.hornocal img{
+    width:38%;
+    max-width:100%;
+    height: auto;
+    display: flex;
+    border: 1px solid black;
+}
+
+.musts{
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    width: 92%;
+    margin:20px auto;
+}
+
+.musts img{
+    width:32%;
+    height: auto;
+    display: flex;
+    border:2px solid black;
+    border-radius:0; 
+}
+
+
+footer{
+    height: 30vh; background-color: black;
+}
+
+
+@media (max-width:992px){
+    .photos img, 
+    .musts img{
+        width: 48%;
+}
+}
+
+@media (max-width:768px){
+    .photos img,
+    .musts img, 
+    .hornocal img {
+        width:100%;
+    }
+}
